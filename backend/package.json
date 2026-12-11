@@ -1,0 +1,27 @@
+{
+  "name": "nutri7-backend",
+  "version": "1.0.0",
+  "description": "Nutri7 Node.js Express & MySQL Backend",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "seed": "node src/db/seed.js",
+    "test": "echo \"Error: no test specified\" && exit 0"
+  },
+  "keywords": ["nutri7", "nutrition", "express", "mysql", "react-native"],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.6",
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.2",
+    "mysql2": "^3.16.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
